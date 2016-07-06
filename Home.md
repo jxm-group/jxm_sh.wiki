@@ -5,6 +5,8 @@
 [编译文档 参考](http://wenku.baidu.com/link?url=r6ErwmUjNIAnhkAPbzrCMgRQBdQpL_kgZCvUDDc6IAnmiRNKjLwVoEwKg3np2ir-7LF9s3V7qc-qOVpVg08bRIydcFV4-2naBNrPFFhEC1a)
 
 
+[gtk学习](http://guoyinghui2012.blog.163.com/blog/static/20871720020126294943228/)
+
 
 
 ./remote-viewer spice://192.168.8.116:5900 -f
