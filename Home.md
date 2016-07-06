@@ -10,6 +10,11 @@
 ./remote-viewer spice://192.168.8.116:5900 -f
 
 
+
+---------------------
+./configure --with-gtk=3.0 --prefix=/mcos/dvclient
+
+libevent-dev
 ---------------------
 
 
