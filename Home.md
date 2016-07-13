@@ -4,6 +4,11 @@
 ---------------
 
 
+### 程序员离职后的代码没人敢接手
+![test](http://ww4.sinaimg.cn/mw690/7cc829d3jw1e7bnqi5zy5g209m05b7wi.gif)
+
+------------------
+
 **[virt viewer 下载地址](https://fedorahosted.org/released/virt-viewer/)**
 
 [编译文档 参考](http://wenku.baidu.com/link?url=r6ErwmUjNIAnhkAPbzrCMgRQBdQpL_kgZCvUDDc6IAnmiRNKjLwVoEwKg3np2ir-7LF9s3V7qc-qOVpVg08bRIydcFV4-2naBNrPFFhEC1a)
