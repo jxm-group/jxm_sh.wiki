@@ -1,4 +1,4 @@
-!(test)(http://ww2.sinaimg.cn/mw690/7cc829d3gw1f536a60ak0g205f030x6p.gif)
+![test](http://ww2.sinaimg.cn/mw690/7cc829d3gw1f536a60ak0g205f030x6p.gif)
 
 **[virt viewer 下载地址](https://fedorahosted.org/released/virt-viewer/)**
 
